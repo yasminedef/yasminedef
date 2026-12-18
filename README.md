@@ -1,4 +1,4 @@
-# 𐙚 Hi, I'm Yasmine!
+#  Hi, I'm Yasmine!
 
 ### Computer Science Student | Curious Mind | Creative Developer
 
@@ -13,8 +13,6 @@ I enjoy exploring technology, building creative projects, and turning ideas into
 - 🎓 Computer Science student at USTHB.
 - 💻 Interested in software engineering and web development.
 - 🎨 Passionate about UI/UX design and creativity.
-- 🌱 Currently exploring React and Python.
-- 🤝 Active member of Micro Club.
 - ✨ Learning by building, experimenting and collaborating.
 
 ---
